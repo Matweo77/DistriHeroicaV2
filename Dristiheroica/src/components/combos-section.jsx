@@ -47,7 +47,7 @@ const combos = [
       { name: "Prime Video", logo: "/logos/prime-video.svg", basePrice: 12000 },
       { name: "Disney+", logo: "/logos/disney-plus.svg" },
     ],
-    price: "$ 16.000",
+    price: "$ 18.000",
   },
   {
     name: "PRIME VIDEO + DISNEY PREMIUM",
@@ -56,7 +56,7 @@ const combos = [
       { name: "Prime Video", logo: "/logos/prime-video.svg", basePrice: 12000 },
       { name: "Disney+", logo: "/logos/disney-plus.svg" },
     ],
-    price: "$ 18.000",
+    price: "$ 20.000",
   },
   {
     name: "HBO MAX + DISNEY BASICO",
