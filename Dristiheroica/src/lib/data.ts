@@ -32,22 +32,7 @@ export const services: Service[] = [
     tag: "Popular",
     accent: "#113CCF",
   },
-  {
-    name: "Directv Go",
-    logo: "/logos/Dgo.png",
-    logoClass: "h-15",
-    tag:"200 Canales en vivo",
-    price: "$25.000",
-    accent: "#FE8E1A",
-  },
-  {
-    name: "Disney Plus",
-    logo: "/logos/disney-plus.svg",
-    logoClass: "h-14",
-    price: "$ 13.000",
-    accent: "#113CCF",
-  },
-  {
+    {
     name: "Prime video",
     logo: "/logos/prime-video.svg",
     logoClass: "h-10",
@@ -56,11 +41,25 @@ export const services: Service[] = [
     accent: "#00A8E1",
   }, 
   {
+    name: "Disney Plus",
+    logo: "/logos/disney-plus.svg",
+    logoClass: "h-14",
+    price: "$ 13.000",
+    accent: "#113CCF",
+  },
+  {
     name: "HBO Max",
     logo: "/logos/hbomax.jpg",
     logoClass: "h-17",
     price: "$ 11.000",
     accent: "#7B2FF7",
+  },
+  {
+    name: "Crunchyroll",
+    logo: "/logos/Crunchyroll.png",
+    logoClass: "h-16",
+    price: "$12.000",
+    accent: "#FF5A00",
   },
   {
     name: "Paramount+",
@@ -77,18 +76,19 @@ export const services: Service[] = [
     accent: "#FC1C1C",
   },
   {
+    name: "Directv Go",
+    logo: "/logos/Dgo.png",
+    logoClass: "h-15",
+    tag:"200 Canales en vivo",
+    price: "$25.000",
+    accent: "#FE8E1A",
+  },
+  {
     name: "Universal +",
     logo: "/logos/Universal.png",
     logoClass: "h-32",
     price: "$13.500",
     accent: "#FDFDFD",
-  },
-  {
-    name: "Crunchyroll",
-    logo: "/logos/Crunchyroll.png",
-    logoClass: "h-16",
-    price: "$12.000",
-    accent: "#FF5A00",
   },
   {
     name: "Rakuten Viki",
