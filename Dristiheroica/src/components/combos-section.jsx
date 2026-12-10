@@ -74,7 +74,7 @@ const combos = [
       { name: "HBO Max", logo: "/logos/hbo-max-mono.svg", basePrice: 11000 },
       { name: "Disney+", logo: "/logos/disney-plus.svg" },
     ],
-    price: "$ 19.000",
+    price: "$ 20.000",
   },
 ]
 
